@@ -1,0 +1,7 @@
+John Doe
+Experienced Data Scientist with 3 years of experience in Python, pandas, numpy, and machine learning.
+Worked on NLP projects using transformers and deployed models using Docker and AWS.
+
+Projects:
+- Sentiment analysis project using Python and scikit-learn
+- Data pipeline with pandas and SQL

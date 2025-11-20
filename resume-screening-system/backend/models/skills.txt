@@ -1,0 +1,23 @@
+python
+java
+c++
+sql
+machine learning
+deep learning
+nlp
+data analysis
+pandas
+numpy
+docker
+kubernetes
+aws
+azure
+gcp
+tensorflow
+pytorch
+scikit-learn
+communication
+leadership
+project management
+react
+node.js

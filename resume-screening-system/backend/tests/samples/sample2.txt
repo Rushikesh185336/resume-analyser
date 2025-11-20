@@ -1,0 +1,5 @@
+Jane Smith
+Senior Backend Engineer with 6 years experience in Java, AWS, Docker, and Kubernetes.
+Focused on high-scale services, CI/CD, and cloud deployments.
+
+Skills: Java, Spring Boot, AWS, Docker, Kubernetes, SQL
